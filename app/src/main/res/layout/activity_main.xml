@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0F172A">
+
+    <com.example.clock.AnalogClockView
+        android:id="@+id/analogClock"
+        android:layout_width="300dp"
+        android:layout_height="300dp" />
+
+    <TextView
+        android:id="@+id/textDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/monday_15_january_2026"
+        android:textSize="18sp"
+        android:textColor="#E5E7EB"
+        android:fontFamily="sans-serif-medium" />
+
+</LinearLayout>

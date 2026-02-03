@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "161740206305",
+    "project_id": "clock-e3fbf",
+    "storage_bucket": "clock-e3fbf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161740206305:android:1c2f9ff964a1e9d381c7a0",
+        "android_client_info": {
+          "package_name": "com.example.clock"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPbBAyEJrmG7IYNDVxk1Yadf6qzWYyRGQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

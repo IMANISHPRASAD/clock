@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="chatBox" type="id" />
+    <item name="editMessage" type="id" />
+    <item name="btnSend" type="id" />
+    <item name="txtMessage" type="id" />
+    <item name="textMessage" type="id" />
+    <item name="analogClock" type="id" />
+</resources>

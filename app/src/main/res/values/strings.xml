@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">DHARSHINI</string>
+    <string name="clock">Clock</string>
+    <string name="send">Send</string>
+    <string name="message">Message</string>
+    <string name="type_message">Type message</string>
+    <string name="Send">Send</string>
+    <string name="Type_message">Type message</string>
+    <string name="chat_messages_list">Chat messages list</string>
+    <string name="tYpe_message">Type message</string>
+    <string name="chat_message_format">%1$s: %2$s</string>
+    <string name="chat_messages">Chat messages</string>
+    <string name="typE_message">Type message</string>
+    <string name="SEND">Send</string>
+    <string name="you_message">You: %1$s</string>
+    <string name="other_message">%1$s: %2$s</string>
+    <string name="monday_15_jan_2026">Monday, 15 Jan 2026</string>
+    <string name="monday_15_january_2026">Monday, 15 January 2026</string>
+    <string name="Message">Message</string>
+
+
+</resources>
